@@ -17,7 +17,7 @@ debug = True
 
 # Create the DB connection
 
-conn = sqlite3.connect('wireless.dbl')
+conn = sqlite3.connect('data/wireless.dbl')
 cursor = conn.cursor()
 
 # Get user input
